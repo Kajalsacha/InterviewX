@@ -1,9 +1,7 @@
-<<<<<<< HEAD
-=======
+
 # InterviewX
 InterviewX is a real-time coding interview platform that combines collaborative code editing, live video calls, secure code execution, and automated evaluation. It enables interviewers and candidates to solve problems together in an environment that closely mirrors real technical interviews.
 
->>>>>>> 37573218e7877f87cc8dc60ce9e06b88c80fbbfc
 <h1 align="center">✨ Full-Stack Interview Platform ✨</h1>
 
 
@@ -46,7 +44,4 @@ JWT_SECRET=your_super_secret_key
 JWT_EXPIRES_IN=7d
 
 CLIENT_URL=http://localhost:5173
-<<<<<<< HEAD
-=======
 
->>>>>>> 37573218e7877f87cc8dc60ce9e06b88c80fbbfc
